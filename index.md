@@ -4,6 +4,8 @@ title: Wonderbrush Privacy Policy
 
 # Wonderbrush Privacy Policy
 
+**Support Wonderbrush:** [https://monobase.com.ua/c/8WGpt9WRNehRuk](https://monobase.com.ua/c/8WGpt9WRNehRuk)
+
 Last updated: 24 December 2026
 
 Wonderbrush is a browser extension that rewrites, fixes and writes text with the AI provider you choose, using your own API key.
