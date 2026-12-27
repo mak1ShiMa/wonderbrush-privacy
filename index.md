@@ -4,7 +4,7 @@ title: Wonderbrush Privacy Policy
 
 # Wonderbrush Privacy Policy
 
-**Support Wonderbrush:** [https://monobase.com.ua/c/8WGpt9WRNehRuk](https://monobase.com.ua/c/8WGpt9WRNehRuk)
+**Support Wonderbrush:** [https://www.patreon.com/c/Wonderissimo/membership](https://www.patreon.com/c/Wonderissimo/membership)
 
 Last updated: 24 December 2026
 
