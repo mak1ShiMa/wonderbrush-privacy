@@ -6,7 +6,7 @@ title: Wonderbrush Privacy Policy
 
 **Support Wonderbrush:** [https://www.patreon.com/c/Wonderissimo/membership](https://www.patreon.com/c/Wonderissimo/membership)
 
-Last updated: 24 December 2026
+Last updated: 27 December 2026
 
 Wonderbrush is a browser extension that rewrites, fixes and writes text with the AI provider you choose, using your own API key.
 
