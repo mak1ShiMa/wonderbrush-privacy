@@ -48,4 +48,4 @@ Wonderbrush's use of information complies with the [Chrome Web Store User Data P
 
 
 ## Changes and contact
-Changes to this policy are posted on this page with a new date. Questions: mak1sh1max@proton.me
+Changes to this policy are posted on this page with a new date. Questions: Wonderissimo@proton.me
