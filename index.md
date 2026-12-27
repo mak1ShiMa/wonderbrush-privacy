@@ -46,5 +46,6 @@ Clear a key in Settings and click Save to remove it. Removing the extension dele
 ## Limited Use
 Wonderbrush's use of information complies with the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/), including the Limited Use requirements. Data is used only to provide the writing features you ask for. It is not sold, not used for advertising or credit decisions, and not read by the developer.
 
+
 ## Changes and contact
 Changes to this policy are posted on this page with a new date. Questions: mak1sh1max@proton.me
